@@ -1,11 +1,12 @@
-const CACHE = "sherwood-v9";
+const CACHE = "sherwood-v11";
 
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=34",
+  "./styles.css?v=35",
   "./app.js?v=25",
   "./kmb.js?v=36",
+  "./weather.js?v=2",
   "./manifest.json",
   "./favicon.svg",
   "./icon-192.png",

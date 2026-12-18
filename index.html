@@ -19,7 +19,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Noto+Sans+TC:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=34" />
+    <link rel="stylesheet" href="styles.css?v=35" />
   </head>
   <body>
     <div class="sheet-page">
@@ -35,9 +35,25 @@
             </button>
           </div>
         </div>
-        <div class="now" aria-live="polite">
-          <p class="now-date" id="now-date">香港時間</p>
+        <div class="now">
+          <div class="now-meta">
+            <p class="now-date" id="now-date">香港時間</p>
+            <button
+              type="button"
+              class="wx-bar"
+              id="wx-bar"
+              hidden
+              aria-expanded="false"
+              aria-controls="wx-tip"
+            >
+              <span class="wx-cond" id="wx-cond" aria-hidden="true"></span>
+              <span class="wx-temp" id="wx-temp"></span>
+              <span class="wx-rain" id="wx-rain" hidden></span>
+              <span class="wx-warns" id="wx-warns" hidden></span>
+            </button>
+          </div>
           <p class="now-clock" id="now-clock">--:--</p>
+          <p class="wx-tip" id="wx-tip" role="status" hidden></p>
         </div>
       </header>
 
@@ -135,6 +151,7 @@
     </div>
     <script src="app.js?v=25"></script>
     <script src="kmb.js?v=36"></script>
+    <script src="weather.js?v=2"></script>
     <script>
       if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
     </script>
